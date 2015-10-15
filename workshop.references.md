@@ -5,6 +5,7 @@ Ruby
 
 Rails
 * [Ruby on Rails Tutorial: Learn Web Development with Rails](https://www.railstutorial.org/). Michael Hartl.
+* [Rails for Zombies](http://railsforzombies.org/).
 
 Otros
 * [Try Git: Code School](https://try.github.io/).
