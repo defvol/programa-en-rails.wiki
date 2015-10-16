@@ -46,6 +46,8 @@ class Post < ActiveRecord::Base
 end
 ```
 
+![Validating posts](https://raw.githubusercontent.com/rodowi/programa-en-rails/master/wiki/blog-03-validation.jpg)
+
 Mejoremos el layout del post modificando el template ERB
 ```html
 <!-- app/views/posts/show.html.erb -->
@@ -138,6 +140,8 @@ class CommentsController < ApplicationController
   end
 end
 ```
+
+![Commenting posts](https://raw.githubusercontent.com/rodowi/programa-en-rails/master/wiki/blog-04-comments.jpg)
 
 En Rails 4 se protege la asignación masiva, por lo que recibes el error `ActiveModel::ForbiddenAttributesError` si no defines (whitelist) los params con require y permit. Ver http://edgeapi.rubyonrails.org/classes/ActionController/Parameters.html
 
