@@ -20,6 +20,10 @@ $ open http://localhost:3000/posts
 $ rails server
 ```
 
+![Listing posts](https://raw.githubusercontent.com/rodowi/programa-en-rails/master/wiki/blog-01-posts.jpg)
+
+![Editing posts](https://raw.githubusercontent.com/rodowi/programa-en-rails/master/wiki/blog-02-edit.jpg)
+
 Rails automáticamente abstrae las tareas sobre la base de datos
 ```bash
 Started POST "/posts" for ::1 at 2015-10-15 09:10:00 -0500
