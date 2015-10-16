@@ -34,10 +34,8 @@ Completed 302 Found in 13ms (ActiveRecord: 2.1ms)
 ```
 
 Pero a un artículo no le puede faltar título o contenido
-```bash
-$ vim app/models/post.rb
-```
 ```ruby
+# app/models/post.rb
 class Post < ActiveRecord::Base
   has_many :comments
   validates_presence_of :body, :title
@@ -45,10 +43,8 @@ end
 ```
 
 Mejoremos el layout del post modificando el template ERB
-```bash
-$ vim app/views/posts/show.html.erb
-```
 ```html
+<!-- app/views/posts/show.html.erb -->
 <h2><%= link_to_unless_current @post.title, @post %></h2>
 <%= simple_format @post.body %>
 ```
@@ -56,11 +52,11 @@ $ vim app/views/posts/show.html.erb
 Y mejoramos nuestro código usando partials
 ```bash
 $ touch app/views/posts/_post.html.erb
-$ vim app/views/posts/_post.html.erb
 ```
 
-Movemos parte del código previamente en `app/views/posts/show.html.erb`
+Movemos parte del código previamente en `app/views/posts/show.html.erb` a `_post.html.erb`
 ```html
+<!-- app/views/posts/_post.html.erb -->
 <h2><%= link_to_unless_current post.title, post %></h2>
 <%= simple_format post.body %>
 ```
@@ -76,11 +72,11 @@ No puede haber blog sin sección de comentarios
 ```bash
 $ rails g resource Comment post:references body:text
 $ bundle exec rake db:migrate
-$ vim app/models/post.rb
 ```
 
 Un post puede tener muchos comentarios
 ```ruby
+# app/models/post.rb
 class Post < ActiveRecord::Base
   has_many :comments
   validates_presence_of :body, :title
@@ -94,6 +90,7 @@ $ vim config/routes.rb
 $ rake routes
 ```
 ```ruby
+# config/routes.rb
 Rails.application.routes.draw do
   resources :posts do
     resources :comments, :only => [:create]
