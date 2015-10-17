@@ -1,3 +1,14 @@
+## Instalaciones
+
+Instalar una versión de ruby y rails
+```bash
+rvm install 2.1.2
+rvm use 2.1.2
+gem install rails -v 4.2.2
+```
+
+Referencia: https://rvm.io/rvm/basics
+
 ## Comandos de Rails
 
 Crear una app, generar los recursos User y Tweet, y correr las migraciones de la base de datos
@@ -12,6 +23,11 @@ Instalar dependencias y levantar el servidor
 ```bash
 bundle install
 rails server
+```
+
+Abrir la consola
+```bash
+rails console
 ```
 
 ## Usando Git para el control de versiones del código
