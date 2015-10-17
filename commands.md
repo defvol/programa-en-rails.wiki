@@ -1,3 +1,19 @@
+## Comandos de Rails
+
+Crear una app, generar los recursos User y Tweet, y correr las migraciones de la base de datos
+```bash
+rails new nueva-app
+rails generate scaffold User email:string
+rails generate scaffold Tweet body:text user_id:references
+rake db:migrate
+```
+
+Instalar dependencias y levantar el servidor
+```bash
+bundle install
+rails server
+```
+
 ## Usando Git para el control de versiones del código
 
 Preparar los archivos modificados para guardarse en el commit
