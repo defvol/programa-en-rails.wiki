@@ -30,6 +30,8 @@ Abrir la consola
 rails console
 ```
 
+Referencia: http://guides.rubyonrails.org/command_line.html
+
 ## Usando Git para el control de versiones del código
 
 Preparar los archivos modificados para guardarse en el commit
@@ -42,6 +44,8 @@ Subir cambios al origen (en nuestro caso GitHub)
 ```bash
 git push origin
 ```
+
+Referencias: https://training.github.com/kit/downloads/es/github-git-cheat-sheet.pdf
 
 ## Creando y subiendo apps a Heroku
 
@@ -60,3 +64,5 @@ Correr una migración en heroku
 ```bash
 heroku run rake db:migrate
 ```
+
+Referencia: https://devcenter.heroku.com/articles/heroku-command
